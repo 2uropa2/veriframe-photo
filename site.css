@@ -73,8 +73,10 @@ p{font-size:17px;line-height:1.65;color:var(--muted)}
 #divider::-webkit-slider-thumb{appearance:none;width:1px;height:1px}
 #divider::-moz-range-thumb{width:1px;height:1px;border:0}
 .frame:has(#divider:focus-visible){outline:4px solid var(--purple);outline-offset:4px}
-.frame.enlarged #divider{cursor:grab;touch-action:none}
-.frame.enlarged #divider.dragging{cursor:grabbing}
+.frame.enlarged{cursor:grab;touch-action:none}
+.frame.enlarged #divider{pointer-events:none}
+.frame.enlarged .split{cursor:ew-resize;pointer-events:auto}
+.frame.enlarged.dragging{cursor:grabbing}
 .controls{bottom:18px;z-index:2}
 .controls button,.zoom{display:flex;align-items:center;justify-content:center;pointer-events:auto;border-radius:50px}
 .controls button{font-size:17px;width:42px;height:42px}

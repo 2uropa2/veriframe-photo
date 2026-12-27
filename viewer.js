@@ -57,28 +57,35 @@ function divide() {
   range.setAttribute('aria-valuetext',range.value+'%');
 }
 range.oninput = divide;
-range.addEventListener('pointerdown', e => {
-  if (!e.isPrimary || e.button !== 0) return;
+frame.addEventListener('pointerdown', e => {
+  if (scale === 1 || !e.isPrimary || e.button !== 0 || e.target.closest('button')) return;
   const rect = frame.getBoundingClientRect();
   const x = e.clientX - rect.left;
   const offset = x - rect.width * range.valueAsNumber/100;
   const onHandle = Math.abs(offset)<30;
-  if (scale === 1 || onHandle) return;
-  // Zoomed: drag on either picture to pan together. Drag on the divider to compare.
+  // Handle gestures outside the native range when zoomed to prevent a second
+  // touch action on Android from moving the divider while panning.
   e.preventDefault();
-  pan = {id:e.pointerId,x:e.clientX-dx,y:e.clientY-dy};
-  range.setPointerCapture(e.pointerId);
-  range.classList.add('dragging');
+  pan = {id:e.pointerId,x:e.clientX-dx,y:e.clientY-dy,onHandle,offset};
+  frame.setPointerCapture(e.pointerId);
+  frame.classList.toggle('dragging',!onHandle);
 });
-range.addEventListener('pointermove', e => {
+frame.addEventListener('pointermove', e => {
   if (!pan || pan.id !== e.pointerId) return;
+  if (pan.onHandle) {
+    const rect = frame.getBoundingClientRect();
+    range.value = Math.round((e.clientX-rect.left-pan.offset)*100/rect.width);
+    divide();
+    return;
+  }
   dx = e.clientX-pan.x;
   dy = e.clientY-pan.y;
   paint();
 });
-range.addEventListener('lostpointercapture',()=>{
+frame.addEventListener('lostpointercapture',e=>{
+  if (pan?.id!==e.pointerId) return;
   pan = null;
-  range.classList.remove('dragging');
+  frame.classList.remove('dragging');
 });
 range.addEventListener('keydown',e=>{
   if (!e.shiftKey || scale===1 || !e.key.startsWith('Arrow')) return;
