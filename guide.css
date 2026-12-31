@@ -1,0 +1,66 @@
+/* Standalone guides share the app's bundled type and colours. */
+@font-face{font-family:Manrope;src:url(fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Korean;src:url(fonts/korean.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--ink:#10152b;--text:#505870;--accent:#5438d8;--button:#fff;--bg:#fff;--panel:#f2f1ff;--rule:#e2e3f1;--edge:#9899b4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 1rem/1.7 Manrope,Korean,system-ui,sans-serif;letter-spacing:-.018em;overflow-wrap:anywhere}
+:lang(ko) body{word-break:keep-all;letter-spacing:-.028em}
+h1,h2,h3,p,figure,ol{margin:0}
+a{color:var(--accent);text-underline-offset:.24em;font-weight:750}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+header,main,footer{width:min(90%,1088px);margin:auto}
+header,footer,.wordmark,.legend,.bar-label{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header{padding:1.15rem 0;border-bottom:1px solid var(--rule)}
+.wordmark{justify-content:flex-start;gap:.62rem;color:var(--ink);font-size:1.22rem;font-weight:800;text-decoration:none;letter-spacing:-.04em}
+.wordmark img{border-radius:24%}
+header a[hreflang]{font-size:.93rem;padding:6px 0}
+.lead,.columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(285px,34%);align-items:start;gap:clamp(2rem,7vw,6.25rem);padding:clamp(2.7rem,5vw,4.75rem) 0}
+.lead{align-items:center}
+.overline{font-size:.8rem;letter-spacing:.08em;font-weight:800;color:var(--accent);text-transform:uppercase}
+h1,h2,h3{font-weight:800;letter-spacing:-.045em;line-height:1.24;text-wrap:balance}
+h1{font-size:clamp(2.1rem,4.4vw,3.55rem);margin:.9rem 0 1.15rem}
+h2{font-size:clamp(1.55rem,2.6vw,2rem)}
+h3{font-size:1.22rem;margin-bottom:.42rem}
+p{color:var(--text)}
+strong{font-weight:800;color:var(--ink)}
+.intro{font-size:1.12rem}
+.actions{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;margin-top:1.5rem}
+.install{display:inline-block;padding:.85rem 1.3rem;border-radius:.78rem;background:var(--accent);color:var(--button);text-decoration:none;font-size:1rem;font-weight:800}
+.install:hover{box-shadow:0 0 0 3px var(--rule)}
+.small,figcaption,footer{color:var(--text);font-size:.875rem;line-height:1.6}
+.lead .small{margin-top:1rem}
+.measure{margin-top:2.25rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.legend{align-items:baseline;flex-wrap:wrap;gap:.4rem;margin-bottom:1.2rem}
+.legend h2{font-size:1.12rem;letter-spacing:-.02em}
+.bar-label{font-size:.95rem;margin:.85rem 0 .35rem;font-variant-numeric:tabular-nums}
+.bar{height:.58rem;background:var(--rule);border-radius:1rem;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);border-radius:inherit}
+.bar.last i{background:var(--accent)}
+.measure figcaption{margin-top:1.1rem}
+.screen{max-width:322px;margin:auto;text-align:center}
+.screen img{width:100%;display:block;height:auto;border-radius:1rem;box-shadow:0 0 0 1px var(--rule),0 18px 48px #0d143714}
+.screen figcaption{margin-top:1rem}
+.columns{border-block:1px solid var(--rule)}
+ol{list-style:none;counter-reset:action;padding:0}
+li{position:relative;counter-increment:action;padding-left:3rem;margin-top:1.9rem}
+li:before{content:counter(action,decimal-leading-zero);position:absolute;top:0;left:0;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
+aside{background:var(--panel);padding:clamp(1.25rem,2.4vw,2rem);border-radius:1.25rem}
+aside h2{font-size:1.4rem;margin-bottom:.85rem}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:1.4rem 0 1.1rem}
+label{font-weight:700;font-size:.93rem;min-width:0}
+input{display:block;margin-top:.4rem;background:var(--bg);border:1px solid var(--edge);border-radius:.55rem;padding:.62rem .72rem;font:inherit;font-size:1rem;width:100%;color:var(--ink)}
+output{display:block;color:var(--accent);font-size:1.7rem;font-weight:800;margin-bottom:.5rem;line-height:1.3}
+.more{padding:clamp(2.4rem,5vw,4rem) 0;max-width:790px}
+.more h3{margin-top:1.6rem}
+.more p+p{margin-top:1rem}
+footer{padding:1.6rem 0 2.6rem;border-top:1px solid var(--rule);flex-wrap:wrap}
+@media(max-width:780px){
+ .lead,.columns{grid-template-columns:minmax(0,1fr);gap:2rem;padding:2.25rem 0}
+ .screen{max-width:min(80%,285px)}
+ .intro{font-size:1.04rem}
+ .actions{gap:1rem}
+ .wordmark{font-size:1.05rem}
+ li{padding-left:2.2rem}
+ .measure{margin-top:1.7rem}
+}

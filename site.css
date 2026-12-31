@@ -218,3 +218,8 @@ html:has(dialog[open]){overflow:hidden}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(forced-colors:active){h1 span{-webkit-text-fill-color:currentColor}.split{border-left:2px solid CanvasText}}
+.guide-link{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 18px;background:#f4f3ff;border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,36px);margin-block:0 clamp(40px,6vw,76px);text-align:left}
+.guide-link span{color:var(--purple);font-size:.84rem;letter-spacing:.05em;font-weight:800;text-transform:uppercase}
+.guide-link strong{font-size:clamp(1.17rem,2vw,1.7rem);letter-spacing:-.038em;line-height:1.4;text-wrap:balance;overflow-wrap:anywhere}
+.guide-link span:last-child{grid-area:1/2/3/3;font-size:1.8rem}
+.guide-link:hover strong,.guide-link:focus-visible strong{text-decoration:underline;text-underline-offset:.16em}

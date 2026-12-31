@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>사진 여러 장을 합쳐 10MB 이하로 줄이는 법 | 버리프레임 포토</title>
+  <meta name="description" content="안드로이드에서 사진마다 용량을 맞추지 않고 전체 합계를 10MB로 정하는 방법입니다. 갤럭시 S23+ 사진 6장 실측과 사진 한 장당 평균 용량 계산기를 확인하세요.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://2uropa2.github.io/veriframe-photo/ko/compress-photos-to-10mb/">
+  <link rel="alternate" hreflang="ko" href="https://2uropa2.github.io/veriframe-photo/ko/compress-photos-to-10mb/">
+  <link rel="alternate" hreflang="en" href="https://2uropa2.github.io/veriframe-photo/compress-photos-to-10mb/">
+  <link rel="alternate" hreflang="x-default" href="https://2uropa2.github.io/veriframe-photo/compress-photos-to-10mb/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="사진 여러 장을 합쳐 10MB 이하로 줄이는 법 | 버리프레임 포토">
+  <meta property="og:description" content="안드로이드에서 사진마다 용량을 맞추지 않고 전체 합계를 10MB로 정하는 방법입니다. 갤럭시 S23+ 사진 6장 실측과 사진 한 장당 평균 용량 계산기를 확인하세요.">
+  <meta property="og:url" content="https://2uropa2.github.io/veriframe-photo/ko/compress-photos-to-10mb/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://2uropa2.github.io/veriframe-photo/media/ko-3-limit.webp">
+  <meta property="og:image:alt" content="버리프레임 포토 용량에 맞추기에서 사진당과 전체 합계를 고르는 화면">
+  <link rel="icon" href="../../media/icon.png">
+  <link rel="stylesheet" href="../../guide.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"사진 여러 장을 합쳐 10MB 안에 보내려면","description":"안드로이드에서 사진마다 용량을 맞추지 않고 전체 합계를 10MB로 정하는 방법입니다. 갤럭시 S23+ 사진 6장 실측과 사진 한 장당 평균 용량 계산기를 확인하세요.","url":"https://2uropa2.github.io/veriframe-photo/ko/compress-photos-to-10mb/","mainEntityOfPage":"https://2uropa2.github.io/veriframe-photo/ko/compress-photos-to-10mb/","image":["https://2uropa2.github.io/veriframe-photo/media/ko-3-limit.webp"],"inLanguage":"ko","author":{"@type":"Organization","name":"Veriframe","url":"https://2uropa2.github.io/veriframe-photo/"},"about":{"@type":"MobileApplication","name":"Veriframe Photo","operatingSystem":"Android","url":"https://2uropa2.github.io/veriframe-photo/"}}</script>
+  <script defer src="../../guide.js"></script>
+</head>
+<body>
+<header>
+  <a class="wordmark" href="../../ko/"><img width="36" height="36" src="../../media/icon.png" alt="">Veriframe Photo</a>
+  <a lang="en" hreflang="en" href="../../compress-photos-to-10mb/">English</a>
+</header>
+<main>
+<article>
+  <div class="lead">
+    <div>
+      <p class="overline">사진 압축 가이드</p>
+      <h1>사진 여러 장을 합쳐 10MB 안에 보내려면</h1>
+      <p class="intro">사진을 여섯 장 골랐는데 첨부 한도가 10MB라면, 각 사진을 10MB로 줄여도 한도를 넘을 수 있습니다. 버리프레임 포토에서 <strong>전체 합계</strong>를 선택하면 여섯 장이 쓸 용량을 앱이 나눠 계산합니다.</p>
+      <div class="actions"><a class="install" href="https://play.google.com/store/apps/details?id=com.veriframe.photo&amp;hl=ko&amp;referrer=utm_source%3Dveriframe_photo_guide%26utm_medium%3Dreferral%26utm_campaign%3Dcompress-photos-to-10mb_ko">Google Play에서 설치</a><a href="../../ko/#demo">사진 확대 비교하기</a></div>
+      <p class="small">안드로이드 무료 버전에서는 한 번에 30장까지 압축할 수 있습니다. 광고가 포함됩니다.</p>
+      <figure class="measure">
+        <div class="legend"><h2>Galaxy S23+에서 사진 6장으로 시험한 결과</h2></div>
+        <div class="bar-label"><span>JPEG 원본 6장</span><strong>39.74&nbsp;MB</strong></div>
+        <div class="bar" aria-hidden="true"><i style="width:100%"></i></div>
+        <div class="bar-label"><span>합계 10MB 설정 · 공유본</span><strong>9.36&nbsp;MB</strong></div>
+        <div class="bar" aria-hidden="true"><i style="width:23.56%"></i></div>
+        <div class="bar-label"><span>합계 7MB 설정 · 공유본</span><strong>6.61&nbsp;MB</strong></div>
+        <div class="bar last" aria-hidden="true"><i style="width:16.64%"></i></div>
+        <figcaption>10MB로 설정했더니 공유할 사진 여섯 장이 총 9,364,589바이트였습니다. 개발 과정에서 설정을 조정할 때 쓴 공개 사진으로 한도별로 한 번씩 측정했습니다. 전송 전 파일 크기이며 사진에 따라 결과가 달라집니다.</figcaption>
+      </figure>
+    </div>
+    <figure class="screen">
+      <a href="../../media/ko-3-limit.webp"><img src="../../media/ko-3-limit.webp" alt="버리프레임 포토 용량에 맞추기에서 사진당과 전체 합계를 고르는 화면" width="680" height="1208" fetchpriority="high"></a>
+      <figcaption>화면은 AI로 만든 예시 사진 3장에 합계 1MB를 지정한 경우입니다. 여섯 장 실측과는 다른 예시입니다.</figcaption>
+    </figure>
+  </div>
+  <div class="columns">
+    <section>
+      <h2>‘사진당’과 ‘전체 합계’ 중 무엇을 고를까요?</h2>
+      <ol role="list">
+        <li><h3>제출 화면에서 제한 문구를 읽습니다</h3><p>‘첨부파일 전체 10MB 이하’라면 <strong>전체 합계</strong>를, ‘파일 하나당 500KB 이하’라면 <strong>사진당</strong>을 고르면 됩니다. 두 조건이 모두 있다면 개별 파일과 합계를 따로 확인하세요.</p></li>
+        <li><h3>사진을 모두 고른 뒤 10MB를 누릅니다</h3><p><strong>용량에 맞추기 → 전체 합계 → 10MB</strong> 순서로 선택합니다. 서류 PDF 2MB를 함께 보내야 한다면 사진에 쓸 수 있는 몫은 최대 8MB입니다. 이때는 직접 입력으로 사진 합계를 조금 더 낮게 잡으세요.</p></li>
+        <li><h3>보내기 전에 가장 중요한 부분을 확대합니다</h3><p>용량을 맞추면서 해상도가 낮아질 수 있습니다. 영수증은 합계 금액과 날짜, 가족사진은 눈가와 머리카락을 확대해 원본과 비교하세요. 글자가 흐려졌다면 사진을 나눠 보내거나 한도를 높일 수 있는지 확인합니다.</p></li>
+        <li><h3>공유할 사진의 합계를 확인합니다</h3><p>결과 화면에서 보낼 사진을 고릅니다. 선택을 바꾸면 합계도 바뀝니다. <strong>공유</strong>를 누르기 전에 필요한 사진이 모두 포함됐는지, 공유본의 총용량이 한도 안에 드는지 확인하세요.</p></li>
+      </ol>
+    </section>
+    <aside aria-labelledby="calc" hidden>
+      <h2 id="calc">한 장에 평균 몇 MB일까?</h2>
+      <p>다른 첨부파일을 뺀 뒤 사진에 쓸 수 있는 용량과 장수를 입력하세요.</p>
+      <div class="fields">
+        <label>한도(MB)<input type="number" id="mb" inputmode="decimal" min="0.001" max="1000000" step="any" required value="10"></label>
+        <label>사진 수(장)<input type="number" id="quantity" inputmode="numeric" min="1" max="1000000" step="1" required value="6"></label>
+      </div>
+      <p class="small" id="output-label">장당 평균</p>
+      <output aria-labelledby="output-label" for="mb quantity" aria-live="polite"></output>
+      <p class="small">똑같이 나눴을 때의 참고값입니다. 실제 앱은 사진마다 다르게 배분합니다. 사진을 올릴 필요는 없습니다.</p>
+    </aside>
+  </div>
+  <section class="more">
+    <h2>저장할 때와 공유할 때 용량이 다른 이유</h2>
+    <h3>같은 사진 여섯 장인데 숫자가 다릅니다</h3>
+    <p>10MB로 설정한 시험에서 저장본은 9.37MB, 공유본은 9.36MB였습니다. 저장본에는 앱이 읽은 촬영일과 위치를 유지하고, 앱에서 바로 공유하는 JPEG에서는 이 정보를 뺍니다. 사진에 찍힌 주소나 얼굴은 그대로 보입니다.</p>
+    <h3>압축한 뒤에 원본을 지워도 될까요?</h3>
+    <p>공유용 사본은 갤러리에 저장되지 않습니다. 보관하려면 먼저 새로 저장한 뒤 갤러리에서 직접 열어 보세요. 모션 포토의 움직임이나 HDR 효과가 중요하다면 원본도 백업해 두세요.</p>
+    <div class="actions"><a class="install" href="https://play.google.com/store/apps/details?id=com.veriframe.photo&amp;hl=ko&amp;referrer=utm_source%3Dveriframe_photo_guide%26utm_medium%3Dreferral%26utm_campaign%3Dcompress-photos-to-10mb_ko">Google Play에서 설치</a><a href="../../ko/#demo">원본과 압축본을 확대해서 비교하기</a></div>
+  </section>
+</article>
+</main>
+<footer>
+  <a href="../../ko/">Veriframe Photo</a>
+  <a href="https://veriframe-photo.web.app/privacy.html#ko">개인정보처리방침</a>
+</footer>
+</body>
+</html>
